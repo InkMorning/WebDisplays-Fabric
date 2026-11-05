@@ -10,10 +10,11 @@
     "Mysticpasta1",
     "montoyo",
     "WaterPicker"
+    “InkMorning”
   ],
   "contact": {
-    "homepage": "https://github.com/CinemaMod/webdisplays",
-    "sources": "https://github.com/CinemaMod/webdisplays"
+    "homepage": "None",
+    "sources": "https://github.com/InkMorning/WebDisplays-Fabric"
   },
   "license": "MIT",
   "environment": "*",
